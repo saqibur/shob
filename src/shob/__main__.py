@@ -1,4 +1,5 @@
-from shob.tui import main
+from tui import ShobTUI
 
 if __name__ == "__main__":
-    main()
+    app = ShobTUI()
+    app.run()
